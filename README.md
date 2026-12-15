@@ -6,6 +6,10 @@ The same features are available in a React web app and a Flutter mobile app, bot
 
 COP 4331C Large Project, Fall 2026. Built by Jatin Phalswal.
 
+- Web app: https://hackmatch-ucf.vercel.app
+- API docs (SwaggerHub): https://app.swaggerhub.com/apis/jatinphalswal/hackmatch-api/1.0.0
+- Android APK: https://github.com/jatinalafaya-ui/hackmatch/releases/tag/v1.0.0
+
 ## Features
 
 - Registration with email verification (single-use link, expires in 24 hours)
